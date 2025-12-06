@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Inter-bold";
+  src: url("../news-homepage-main/assets/fonts/static/Inter-ExtraBold.ttf");
+}
+@font-face {
+    font-family: 'Inter-regular';
+    src: url('../news-homepage-main/assets/fonts/static/Inter-Regular.ttf');
+}
+.font-w {
+  font-family: "Inter-w";
+}
+.container {
+  width: 1200px;
+  height: auto;
+  margin: 50px auto;
+}

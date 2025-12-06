@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Inter-bold';
+    src: url('../news-homepage-main/assets/fonts/static/Inter-Bold.ttf');
+}
+.font-w{
+    font-family:'Inter-w';
+}
+.container{
+width: 800px;
+height: auto;
+margin: 50px auto;
+background-color: red;
+}
